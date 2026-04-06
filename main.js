@@ -1,4 +1,4 @@
-const mainHeading = document.querySelector("main heading");
+const mainHeading = document.querySelector("#main heading");
 console.log(mainHeading);
 
 const introParagraph = document.querySelector(".intro-paragraph");
@@ -35,7 +35,7 @@ mainHeading.style.fontsize = "54px";
 // 1.Click event, 2. Mouseover event, 3. Keydown event,
 // 4.Input event, 5.Submit event
 
-const changeButton = document.querySelector("change-paragraph");
+const changeButton = document.querySelector("#change-paragraph");
 changeButton.addEventListener("click",function () {
     secondParagraph.textContent = "The paragraph has been changed!";
     secondParagraph.style.color = "Red";
